@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hololive TCG 主推牌組環境排名｜HoloTCG 繁中</title>
+<meta name="description" content="Hololive TCG 日本大賽環境：最近 30 天 93 場賽事、744 次入賞的主推牌組使用率排名，附各主推的核心卡與近期入賞牌組。">
+<link rel="canonical" href="https://tetsunekko.github.io/holotcgtw/oshi/">
+<link rel="icon" type="image/png" href="/holotcgtw/favicon.png">
+<meta name="theme-color" content="#1a1625">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HoloTCG 繁中">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="Hololive TCG 主推牌組環境排名｜HoloTCG 繁中">
+<meta property="og:description" content="Hololive TCG 日本大賽環境：最近 30 天 93 場賽事、744 次入賞的主推牌組使用率排名，附各主推的核心卡與近期入賞牌組。">
+<meta property="og:url" content="https://tetsunekko.github.io/holotcgtw/oshi/">
+<meta property="og:image" content="https://tetsunekko.github.io/holotcgtw/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HoloTCG 繁中","item":"https://tetsunekko.github.io/holotcgtw/"},{"@type":"ListItem","position":2,"name":"主推環境","item":"https://tetsunekko.github.io/holotcgtw/oshi/"}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#1a1625;color:#eee8fa;font:16px/1.75 system-ui,"Microsoft JhengHei","Noto Sans TC",sans-serif}
+a{color:#c4b2ff}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+header a{text-decoration:none}
+header .home{font-weight:800;color:#eee8fa;margin-right:auto}
+nav{font-size:14px;color:#a89bbd;margin:4px 0 12px}
+h1{font-size:1.6rem;line-height:1.35;margin:0 0 6px}
+h2{font-size:1.2rem;margin:32px 0 12px}
+.sub{color:#b3a7c7;font-size:14px;margin:0}
+.card{display:flex;gap:18px;align-items:flex-start;margin-bottom:20px}
+.card img{width:130px;border-radius:8px;flex-shrink:0}
+.go{display:inline-block;margin-top:12px;padding:7px 16px;border-radius:999px;background:#a78bfa;color:#1a1625;font-weight:700;text-decoration:none;font-size:14px}
+article{background:#241d33;border:1px solid #3b3050;border-radius:12px;padding:14px 16px;margin:12px 0}
+article h3{font-size:1rem;line-height:1.75;margin:0 0 8px;white-space:pre-line}
+article p{margin:0;white-space:pre-line;color:#d9cfe8}
+.meta{font-size:13px;color:#a89bbd;margin-bottom:6px}
+.rel,details{font-size:14px;margin-top:10px;color:#b3a7c7}
+summary{cursor:pointer}
+details p{font-size:14px;margin-top:6px}
+ul.list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 16px}
+ul.list li{font-size:15px}
+ul.list small{color:#a89bbd}
+footer{color:#a89bbd;font-size:13px;padding-top:28px;padding-bottom:40px}
+@media(max-width:480px){.card img{width:96px}h1{font-size:1.35rem}}
+.card img{height:auto}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0;padding:0}
+.stats div{background:#241d33;border:1px solid #3b3050;border-radius:12px;padding:10px 14px}
+.stats dt{font-size:13px;color:#b3a7c7}
+.stats dd{margin:0;font-size:1.4rem;font-weight:800;line-height:1.4}
+.stats dd small{display:block;font-size:12px;font-weight:400;color:#a89bbd;line-height:1.5}
+.note summary{cursor:pointer}
+.note{border:1px solid #a8862a66;background:#2e261433;border-radius:10px;padding:10px 14px;font-size:14px;color:#e8d9a8;margin:16px 0}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:16px 12px}
+.cards li{font-size:13px;line-height:1.5}
+.cards img{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:6px}
+.cards small{display:block;color:#b3a7c7;font-size:12px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{border-bottom:1px solid #3b3050}
+.rows a{display:flex;gap:14px;align-items:center;padding:10px 4px;text-decoration:none;color:#eee8fa}
+.rows a:hover{background:#241d33}
+.rows b{min-width:3.6em;flex-shrink:0}
+.rows .win{color:#f4c842}
+.rows img{width:56px;height:auto;border-radius:4px;flex-shrink:0}
+.rows span{min-width:0;overflow-wrap:anywhere}
+.rows small{display:block;color:#b3a7c7;font-size:13px}
+.links a{display:inline-block;margin-right:16px}
+h2+.sub{margin:-6px 0 12px}
+.cards+.sub{margin-top:16px}
+@media(max-width:480px){header{gap:10px}header a{font-size:14px}}</style>
+<!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3B67TCHDW8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-3B67TCHDW8');
+    </script>
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a496c7175eb4e35b9e9318a763522b6"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header><a class="home" href="/holotcgtw/">HoloTCG 繁中</a><a href="/holotcgtw/oshi/">主推環境</a><a href="/holotcgtw/qa/">規則 Q&amp;A</a><a href="/holotcgtw/">牌組建構器</a></header>
+<main>
+<nav><a href="/holotcgtw/">HoloTCG 繁中</a> › 主推環境</nav>
+<h1>Hololive TCG 主推牌組環境排名</h1>
+<p class="sub">日本官方賽事 93 場、744 次入賞，依使用率排序</p>
+<a class="go" href="/holotcgtw/#meta">開啟環境分析</a>
+<details class="note"><summary>統計期間 2026-11-26～2026-12-26（最近 30 天）（日本賽事）</summary>資料更新 2026-12-26。只計入日本 16 人以上的官方賽事，不含卡墊賽等限定構築賽。只反映日本環境，僅供參考。</details>
+<h2>最近 30 天入賞 10 次以上</h2>
+<ul class="rows"><li><a href="/holotcgtw/oshi/hBP06-006/"><b>第 1 名</b><img src="/holotcgtw/webpcards/hBP06/hBP06-006_OSR.webp" alt="暮娜·惑星諾瓦 hBP06-006" width="56" height="78" loading="lazy"><span>暮娜·惑星諾瓦 牌組<small>hBP06-006</small><small>使用率 18.4%・入賞 137 次・冠軍 19 次・奪冠率 13.9%</small></span></a></li><li><a href="/holotcgtw/oshi/hBP07-006/"><b>第 2 名</b><img src="/holotcgtw/webpcards/hBP07/hBP07-006_OSR.webp" alt="AZKi hBP07-006" width="56" height="78" loading="lazy"><span>AZKi 牌組<small>hBP07-006</small><small>使用率 16.7%・入賞 124 次・冠軍 19 次・奪冠率 15.3%</small></span></a></li><li><a href="/holotcgtw/oshi/hBP09-001/"><b>第 3 名</b><img src="/holotcgtw/webpcards/hBP09/hBP09-001_OSR.webp" alt="大空昴 hBP09-001" width="56" height="78" loading="lazy"><span>大空昴 牌組<small>hBP09-001</small><small>使用率 6.0%・入賞 45 次・冠軍 4 次・奪冠率 8.9%</small></span></a></li><li><a href="/holotcgtw/oshi/hBP01-008/"><b>第 4 名</b><img src="/holotcgtw/webpcards/hBP01/hBP01-008_OSR.webp" alt="果波·卡娜埃露 hBP01-008" width="56" height="78" loading="lazy"><span>果波·卡娜埃露 牌組<small>hBP01-008</small><small>使用率 5.4%・入賞 40 次・冠軍 4 次・奪冠率 10.0%</small></span></a></li><li><a href="/holotcgtw/oshi/hBP07-003/"><b>第 5 名</b><img src="/holotcgtw/webpcards/hBP07/hBP07-003_OSR.webp" alt="大神澪 hBP07-003" width="56" height="78" loading="lazy"><span>大神澪 牌組<small>hBP07-003</small><small>使用率 5.4%・入賞 40 次・冠軍 7 次・奪冠率 17.5%</small></span></a></li><li><a href="/holotcgtw/oshi/hBP07-001/"><b>第 6 名</b><img src="/holotcgtw/webpcards/hBP07/hBP07-001_OSR.webp" alt="角卷綿芽 hBP07-001" width="56" height="78" loading="lazy"><span>角卷綿芽 牌組<small>hBP07-001</small><small>使用率 5.0%・入賞 37 次・冠軍 8 次・奪冠率 21.6%</small></span></a></li><li><a href="/holotcgtw/oshi/hBP09-004/"><b>第 7 名</b><img src="/holotcgtw/webpcards/hBP09/hBP09-004_OSR.webp" alt="卡艾拉·科瓦爾斯基婭 hBP09-004" width="56" height="78" loading="lazy"><span>卡艾拉·科瓦爾斯基婭 牌組<small>hBP09-004</small><small>使用率 4.4%・入賞 33 次・冠軍 4 次・奪冠率 12.1%</small></span></a></li><li><a href="/holotcgtw/oshi/hBP09-003/"><b>第 8 名</b><img src="/holotcgtw/webpcards/hBP09/hBP09-003_OSR.webp" alt="白銀諾艾爾 hBP09-003" width="56" height="78" loading="lazy"><span>白銀諾艾爾 牌組<small>hBP09-003</small><small>使用率 3.6%・入賞 27 次・冠軍 2 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP06-003/"><b>第 9 名</b><img src="/holotcgtw/webpcards/hBP06/hBP06-003_OSR.webp" alt="風真伊呂波 hBP06-003" width="56" height="78" loading="lazy"><span>風真伊呂波 牌組<small>hBP06-003</small><small>使用率 3.1%・入賞 23 次・冠軍 2 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP06-004/"><b>第 10 名</b><img src="/holotcgtw/webpcards/hBP06/hBP06-004_OSR.webp" alt="百鬼綾目 hBP06-004" width="56" height="78" loading="lazy"><span>百鬼綾目 牌組<small>hBP06-004</small><small>使用率 2.7%・入賞 20 次・冠軍 3 次</small></span></a></li><li><a href="/holotcgtw/oshi/hSD21-001/"><b>第 11 名</b><img src="/holotcgtw/webpcards/hSD21/hSD21-001_OSR.webp" alt="熱千玫拉 hSD21-001" width="56" height="78" loading="lazy"><span>熱千玫拉 牌組<small>hSD21-001</small><small>使用率 2.4%・入賞 18 次・冠軍 3 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP10-004/"><b>第 12 名</b><img src="/holotcgtw/webpcards/hBP10/hBP10-004_OSR.webp" alt="儒烏風亭螺鈿 hBP10-004" width="56" height="78" loading="lazy"><span>儒烏風亭螺鈿 牌組<small>hBP10-004</small><small>使用率 2.2%・入賞 16 次・冠軍 3 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP07-005/"><b>第 13 名</b><img src="/holotcgtw/webpcards/hBP07/hBP07-005_OSR.webp" alt="奧羅·克洛尼 hBP07-005" width="56" height="78" loading="lazy"><span>奧羅·克洛尼 牌組<small>hBP07-005</small><small>使用率 2.2%・入賞 16 次・冠軍 1 次</small></span></a></li><li><a href="/holotcgtw/oshi/hEB01-002/"><b>第 14 名</b><img src="/holotcgtw/webpcards/hEB01/hEB01-002_OSR.webp" alt="寶鐘瑪琳 hEB01-002" width="56" height="78" loading="lazy"><span>寶鐘瑪琳 牌組<small>hEB01-002</small><small>使用率 2.2%・入賞 16 次・冠軍 2 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP04-002/"><b>第 15 名</b><img src="/holotcgtw/webpcards/hBP04/hBP04-002_OSR.webp" alt="儒烏風亭螺鈿 hBP04-002" width="56" height="78" loading="lazy"><span>儒烏風亭螺鈿 牌組<small>hBP04-002</small><small>使用率 1.6%・入賞 12 次・冠軍 3 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP01-001/"><b>第 16 名</b><img src="/holotcgtw/webpcards/hBP01/hBP01-001_OSR.webp" alt="天音彼方 hBP01-001" width="56" height="78" loading="lazy"><span>天音彼方 牌組<small>hBP01-001</small><small>使用率 1.5%・入賞 11 次・冠軍 1 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP08-003/"><b>第 17 名</b><img src="/holotcgtw/webpcards/hBP08/hBP08-003_OSR.webp" alt="FUWAMOCO hBP08-003" width="56" height="78" loading="lazy"><span>FUWAMOCO 牌組<small>hBP08-003</small><small>使用率 1.5%・入賞 11 次・冠軍 1 次</small></span></a></li><li><a href="/holotcgtw/oshi/hEB01-003/"><b>第 18 名</b><img src="/holotcgtw/webpcards/hEB01/hEB01-003_OSR.webp" alt="博衣小夜璃 hEB01-003" width="56" height="78" loading="lazy"><span>博衣小夜璃 牌組<small>hEB01-003</small><small>使用率 1.5%・入賞 11 次・冠軍 2 次</small></span></a></li></ul>
+<h2>最近入賞較少</h2>
+<p class="sub">曾經在 30 天內入賞 10 次以上的主推</p>
+<ul class="rows"><li><a href="/holotcgtw/oshi/hBP06-008/"><b>第 19 名</b><img src="/holotcgtw/webpcards/hBP06/hBP06-008_OSR.webp" alt="夏色祭 hBP06-008" width="56" height="78" loading="lazy"><span>夏色祭 牌組<small>hBP06-008</small><small>使用率 1.2%・入賞 9 次・冠軍 0 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP09-005/"><b>第 20 名</b><img src="/holotcgtw/webpcards/hBP09/hBP09-005_OSR.webp" alt="常闇永遠 hBP09-005" width="56" height="78" loading="lazy"><span>常闇永遠 牌組<small>hBP09-005</small><small>使用率 1.2%・入賞 9 次・冠軍 0 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP09-007/"><b>第 21 名</b><img src="/holotcgtw/webpcards/hBP09/hBP09-007_OSR.webp" alt="雪花菈米 hBP09-007" width="56" height="78" loading="lazy"><span>雪花菈米 牌組<small>hBP09-007</small><small>使用率 1.1%・入賞 8 次・冠軍 0 次</small></span></a></li><li><a href="/holotcgtw/oshi/hSD10-001/"><b>第 24 名</b><img src="/holotcgtw/webpcards/hSD10/hSD10-001_OSR.webp" alt="輪堂千速 hSD10-001" width="56" height="78" loading="lazy"><span>輪堂千速 牌組<small>hSD10-001</small><small>使用率 0.8%・入賞 6 次・冠軍 2 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP08-005/"><b>第 27 名</b><img src="/holotcgtw/webpcards/hBP08/hBP08-005_OSR.webp" alt="鷹嶺琉依 hBP08-005" width="56" height="78" loading="lazy"><span>鷹嶺琉依 牌組<small>hBP08-005</small><small>使用率 0.8%・入賞 6 次・冠軍 0 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP07-007/"><b>第 28 名</b><img src="/holotcgtw/webpcards/hBP07/hBP07-007_OSR.webp" alt="桃鈴音音 hBP07-007" width="56" height="78" loading="lazy"><span>桃鈴音音 牌組<small>hBP07-007</small><small>使用率 0.7%・入賞 5 次・冠軍 1 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP08-006/"><b>第 29 名</b><img src="/holotcgtw/webpcards/hBP08/hBP08-006_OSR.webp" alt="一伊那尔栖 hBP08-006" width="56" height="78" loading="lazy"><span>一伊那尔栖 牌組<small>hBP08-006</small><small>使用率 0.5%・入賞 4 次・冠軍 0 次</small></span></a></li><li><a href="/holotcgtw/oshi/hBP08-001/"><b>第 39 名</b><img src="/holotcgtw/webpcards/hBP08/hBP08-001_OSR.webp" alt="IRyS hBP08-001" width="56" height="78" loading="lazy"><span>IRyS 牌組<small>hBP08-001</small><small>使用率 0.1%・入賞 1 次・冠軍 0 次</small></span></a></li></ul>
+</main>
+<footer>資料來源：ブシナビ／Deck Log 公開的日本官方賽事入賞牌組。只反映日本環境，僅供參考，不代表台灣環境或最強構築。統計期間：2026-11-26～2026-12-26（最近 30 天），資料更新：2026-12-26<br>
+非官方玩家工具，禁止商業用途。卡片資料 © 2016 COVER Corp. / hololive OFFICIAL CARD GAME</footer>
+</body>
+</html>
